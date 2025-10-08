@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg-info/
+dist/
+build/
+.eggs/
+*.egg
+
+# Virtual env
+.venv/
+venv/
+env/
+
+# PyTorch / weights / models
+*.pt
+*.pth
+*.ckpt
+
+# Large archives / datasets / exports
+*.zip
+*.tar.gz
+*.tgz
+
+# Ultralytics / YOLO runs and outputs
+runs/
+*/runs/
+
+# OS and IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
